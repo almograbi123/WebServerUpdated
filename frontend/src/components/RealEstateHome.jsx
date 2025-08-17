@@ -363,7 +363,7 @@ const RealEstateHome = () => {
                   </div>
                   <div>
                     <p className="font-medium text-white">052-807-0128</p>
-                    <p className="text-sm text-gray-400">{isRTL ? 'זמין 24/7' : 'Available 24/7'}</p>
+                    <p className="text-sm text-gray-400">זמין 24/7</p>
                   </div>
                 </div>
                 <div className={`flex items-center space-x-3 ${isRTL ? 'space-x-reverse' : ''}`}>
