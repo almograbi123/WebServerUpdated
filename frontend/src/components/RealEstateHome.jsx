@@ -68,8 +68,8 @@ const RealEstateHome = () => {
     if (filters.search) {
       const searchLower = filters.search.toLowerCase();
       filtered = filtered.filter(property =>
-        property.title[language].toLowerCase().includes(searchLower) ||
-        property.location[language].toLowerCase().includes(searchLower) ||
+        property.title.he.toLowerCase().includes(searchLower) ||
+        property.location.he.toLowerCase().includes(searchLower) ||
         property.type.toLowerCase().includes(searchLower)
       );
     }
