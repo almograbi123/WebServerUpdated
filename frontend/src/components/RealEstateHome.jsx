@@ -199,7 +199,7 @@ const RealEstateHome = () => {
                 <PropertyCard
                   key={property.id || property._id}
                   property={property}
-                  language={language}
+                  language="he"
                   onViewDetails={handleViewDetails}
                   onContact={handleContactAgent}
                 />
