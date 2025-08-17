@@ -240,10 +240,10 @@ const RealEstateHome = () => {
                       <Star key={i} className="h-5 w-5 text-yellow-400 fill-current" />
                     ))}
                   </div>
-                  <p className="text-gray-700 mb-4 italic">"{testimonial.text[language]}"</p>
+                  <p className="text-gray-700 mb-4 italic">"{testimonial.text.he}"</p>
                   <div>
-                    <p className="font-semibold text-gray-900">{testimonial.name[language]}</p>
-                    <p className="text-sm text-gray-600">{testimonial.location[language]}</p>
+                    <p className="font-semibold text-gray-900">{testimonial.name.he}</p>
+                    <p className="text-sm text-gray-600">{testimonial.location.he}</p>
                   </div>
                 </CardContent>
               </Card>
