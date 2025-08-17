@@ -336,7 +336,7 @@ const RealEstateHome = () => {
                 </div>
               </div>
               <p className="text-gray-300 text-lg leading-relaxed max-w-md">
-                {mockAgent.bio[language]}
+                {mockAgent.bio.he}
               </p>
               
               {/* WhatsApp Footer Button */}
