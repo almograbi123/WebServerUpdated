@@ -73,7 +73,7 @@ const PropertyCard = ({ property, onViewDetails, onContact }) => {
         <div className="absolute bottom-4 right-4">
           <div className="bg-gradient-to-r from-emerald-600 to-teal-600 text-white px-4 py-2 rounded-lg shadow-lg">
             <p className="font-bold text-lg">
-              {formatCurrency(property.price, language)}
+              {formatCurrency(property.price, 'he-IL')}
             </p>
           </div>
         </div>
