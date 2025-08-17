@@ -415,7 +415,7 @@ const RealEstateHome = () => {
           <div className="border-t border-gray-700 pt-8">
             <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
               <p className="text-gray-400 text-center md:text-right">
-                &copy; 2025 {isRTL ? 'עמית וולף | משווק נדל״ן מוסמך' : 'Amit Wolf | Licensed Real Estate Marketer'}. 
+                &copy; 2025 עמית וולף | משווק נדל״ן מוסמך. 
                 {' '}{t('All rights reserved')}
               </p>
               <div className="flex items-center space-x-4 space-x-reverse">
