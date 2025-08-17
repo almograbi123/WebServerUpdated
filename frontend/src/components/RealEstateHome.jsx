@@ -391,7 +391,7 @@ const RealEstateHome = () => {
             <div className="space-y-6">
               <h4 className="text-xl font-bold text-emerald-400 mb-4">{t('Services')}</h4>
               <ul className="space-y-3 text-gray-300">
-                {mockAgent.specialties[language].map((specialty, index) => (
+                {mockAgent.specialties.he.map((specialty, index) => (
                   <li key={index} className={`flex items-center space-x-3 ${isRTL ? 'space-x-reverse' : ''} hover:text-white transition-colors`}>
                     <CheckCircle className="h-4 w-4 text-emerald-400 flex-shrink-0" />
                     <span>{specialty}</span>
