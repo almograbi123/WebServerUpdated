@@ -3,9 +3,9 @@ import { Phone, MessageCircle, Menu, Globe } from "lucide-react";
 import { useState } from "react";
 import LanguageToggle from "./LanguageToggle";
 
-export default function BrandHeader({ language = 'he', onLanguageChange }) {
+export default function BrandHeader({ language = 'he' }) {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
-  const wa = '972528070128'; // Temporary hardcode to ensure functionality
+  const wa = '972528070128'; // WhatsApp number
   const waHref = wa ? `https://wa.me/${wa}?text=${encodeURIComponent("שלום עמית, אשמח לשוחח לגבי נכסי נדל״ן")}` : null;
 
   return (
