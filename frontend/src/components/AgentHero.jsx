@@ -4,7 +4,7 @@ import { Card, CardContent } from "./ui/card";
 import { Badge } from "./ui/badge";
 
 export default function AgentHero() {
-  const wa = '972528070128'; // Temporary hardcode to ensure functionality
+  const wa = '972528070128'; // WhatsApp number
   const waHref = wa ? `https://wa.me/${wa}?text=${encodeURIComponent("שלום עמית, מחפש/ת נכס בקריית אונו והאזור")}` : null;
 
   const achievements = [
