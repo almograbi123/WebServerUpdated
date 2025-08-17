@@ -16,7 +16,35 @@ code {
         monospace;
 }
 
+/* RTL Support */
+.rtl {
+  direction: rtl;
+}
 
+.ltr {
+  direction: ltr;
+}
+
+/* Hebrew font support */
+[lang="he"], .rtl {
+  font-family: 'Segoe UI', 'Arial Hebrew', 'David', 'Narkisim', Arial, sans-serif;
+}
+
+/* RTL layout adjustments */
+.rtl .space-x-reverse > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-x-reverse: 1;
+}
+
+.rtl .flex-row-reverse {
+  flex-direction: row-reverse;
+}
+
+/* Custom RTL utilities */
+.rtl .mr-1 { margin-right: 0; margin-left: 0.25rem; }
+.rtl .mr-2 { margin-right: 0; margin-left: 0.5rem; }
+.rtl .ml-2 { margin-left: 0; margin-right: 0.5rem; }
+.rtl .pr-10 { padding-right: 2.5rem; }
+.rtl .pl-10 { padding-left: 0; }
 
 @layer base {
   :root {
@@ -74,8 +102,6 @@ code {
     }
 }
 
-
-
 @layer base {
   * {
     @apply border-border;
@@ -84,3 +110,10 @@ code {
     @apply bg-background text-foreground;
     }
 }
+
+
+/* UI polish */
+:root { --brand-ink:#0f172a; --brand-accent:#c7b78e; }
+body { color: var(--brand-ink); }
+.btn-primary { background:#10b981; color:#fff; border-radius:.6rem; padding:.5rem 1rem; }
+.card { border-radius:1rem; box-shadow:0 6px 20px rgba(0,0,0,.06); }
