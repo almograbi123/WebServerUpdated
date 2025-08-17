@@ -31,10 +31,11 @@ const PropertyCard = ({ property, onViewDetails, onContact }) => {
   };
 
   const propertyType = {
-    apartment: isRTL ? 'דירה' : 'Apartment',
-    house: isRTL ? 'בית' : 'House',
-    penthouse: isRTL ? 'פנטהאוז' : 'Penthouse',
-    studio: isRTL ? 'סטודיו' : 'Studio'
+    apartment: 'דירה',
+    house: 'בית',
+    penthouse: 'פנטהאוז',
+    studio: 'סטודיו',
+    condo: 'דירה'
   };
 
   return (
