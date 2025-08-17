@@ -419,7 +419,7 @@ const RealEstateHome = () => {
                 {' '}{t('All rights reserved')}
               </p>
               <div className="flex items-center space-x-4 space-x-reverse">
-                <span className="text-gray-500 text-sm">{isRTL ? 'בניה ועיצוב:' : 'Built with:'}</span>
+                <span className="text-gray-500 text-sm">בניה ועיצוב:</span>
                 <div className="flex items-center space-x-1 space-x-reverse">
                   <span className="text-emerald-400 text-sm font-medium">React</span>
                   <span className="text-gray-500">•</span>
