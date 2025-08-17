@@ -112,8 +112,8 @@ const RealEstateHome = () => {
   };
 
   const handleContactAgent = (property) => {
-    console.log('Contact agent for property:', property.title[language]);
-    alert(`${isRTL ? 'יצירת קשר לגבי' : 'Contacting agent about'} ${property.title[language]}`);
+    console.log('Contact agent for property:', property.title.he);
+    alert(`יצירת קשר לגבי ${property.title.he}`);
   };
 
   const handleContactSubmit = async (e) => {
