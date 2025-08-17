@@ -114,9 +114,9 @@ const PropertyCard = ({ property, onViewDetails, onContact }) => {
         </div>
 
         {/* Description */}
-        {property.description && property.description[language] && (
+        {property.description && property.description.he && (
           <p className="text-gray-600 text-sm line-clamp-2">
-            {property.description[language]}
+            {property.description.he}
           </p>
         )}
 
