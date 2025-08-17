@@ -11,7 +11,7 @@ from datetime import datetime
 import time
 
 class RealEstateAPITester:
-    def __init__(self, base_url="https://whatsapp-sender-7.preview.emergentagent.com"):
+    def __init__(self, base_url="https://docker-fix-2.preview.emergentagent.com"):
         self.base_url = base_url
         self.api_url = f"{base_url}/api"
         self.token = None
