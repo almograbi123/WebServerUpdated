@@ -14,12 +14,13 @@ import {
 } from 'lucide-react';
 import { translations, formatCurrency } from '../i18n';
 
-const PropertyCard = ({ property, language, onViewDetails, onContact }) => {
-  const t = (key) => translations[language][key] || key;
-  const isRTL = language === 'he';
+const PropertyCard = ({ property, onViewDetails, onContact }) => {
+  const language = 'he'; // Always Hebrew
+  const t = (key) => translations.he[key] || key;
+  const isRTL = true; // Always RTL
   
-  const wa = '972528070128'; // Temporary hardcode to ensure functionality
-  const waHref = wa ? `https://wa.me/${wa}?text=${encodeURIComponent(`שלום עמית, אשמח לקבל פרטים נוספים על הנכס: ${property.title[language]} במחיר ${formatCurrency(property.price, language)}`)}` : null;
+  const wa = '972528070128'; // WhatsApp number
+  const waHref = wa ? `https://wa.me/${wa}?text=${encodeURIComponent(`שלום עמית, אשמח לקבל פרטים נוספים על הנכס: ${property.title.he} במחיר ${formatCurrency(property.price, 'he-IL')}`)}` : null;
 
   const handleViewDetails = () => {
     onViewDetails(property.id || property._id);
