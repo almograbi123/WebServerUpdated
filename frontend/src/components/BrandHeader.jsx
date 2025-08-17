@@ -1,7 +1,6 @@
 import { Link } from "react-router-dom";
-import { Phone, MessageCircle, Menu, Globe } from "lucide-react";
+import { Phone, MessageCircle, Menu } from "lucide-react";
 import { useState } from "react";
-import LanguageToggle from "./LanguageToggle";
 
 export default function BrandHeader({ language = 'he' }) {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
