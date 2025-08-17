@@ -331,8 +331,8 @@ const RealEstateHome = () => {
                   className="h-16 w-16 object-contain rounded-lg shadow-md" 
                 />
                 <div>
-                  <h3 className="text-2xl font-bold text-white">{isRTL ? 'עמית וולף | נדל״ן' : 'Amit Wolf | Real Estate'}</h3>
-                  <p className="text-emerald-400 font-medium">{mockAgent.title[language]} • {isRTL ? `רישיון ${mockAgent.licenseNumber}` : `License ${mockAgent.licenseNumber}`}</p>
+                  <h3 className="text-2xl font-bold text-white">עמית וולף | נדל״ן</h3>
+                  <p className="text-emerald-400 font-medium">{mockAgent.title.he} • רישיון {mockAgent.licenseNumber}</p>
                 </div>
               </div>
               <p className="text-gray-300 text-lg leading-relaxed max-w-md">
