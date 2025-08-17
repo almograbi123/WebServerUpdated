@@ -1,0 +1,28 @@
+version: "3.9"
+services:
+  mongo:
+    image: mongo:6
+    restart: unless-stopped
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo_data:/data/db
+
+  backend:
+    build: ./backend
+    env_file:
+      - .env
+    ports:
+      - "8000:8000"
+    depends_on:
+      - mongo
+    environment:
+      MONGODB_URI: "${MONGODB_URI:-mongodb://mongo:27017}"
+      MONGODB_DB: "${MONGODB_DB:-realty}"
+      FRONTEND_ORIGIN: "${FRONTEND_ORIGIN:-http://localhost:5173}"
+      PORT: "${PORT:-8000}"
+    volumes:
+      - ./backend:/app
+
+volumes:
+  mongo_data:

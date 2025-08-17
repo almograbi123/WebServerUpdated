@@ -1,0 +1,33 @@
+
+# Node
+node_modules/
+frontend/node_modules/
+*.log
+dist/
+.build/
+.cache/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.env.*
+*.sqlite3
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Build artifacts
+frontend/build/
+coverage/
+reports/
+
+# Docker
+*.pid
