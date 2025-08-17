@@ -5,7 +5,9 @@ from motor.motor_asyncio import AsyncIOMotorClient
 async def test_db():
     mongo_url = os.environ.get('MONGO_URL', 'mongodb://localhost:27017')
     client = AsyncIOMotorClient(mongo_url)
-    db = client['test_database']
+    db_name = os.environ.get('DB_NAME', 'test_database')
+    db = client[db_name]
+    print(f"Using database: {db_name}")
     
     count = await db.properties.count_documents({})
     print(f"Properties count: {count}")
