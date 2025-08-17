@@ -1,0 +1,92 @@
+version: '3.8'
+
+services:
+  # MongoDB database
+  mongodb:
+    image: mongo:6.0
+    container_name: amit-wolf-mongodb
+    restart: unless-stopped
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongodb_data:/data/db
+      - ./init-mongo.js:/docker-entrypoint-initdb.d/init-mongo.js:ro
+    environment:
+      MONGO_INITDB_DATABASE: real_estate_db
+    networks:
+      - amit-wolf-network
+
+  # Backend API service
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: amit-wolf-backend
+    restart: unless-stopped
+    ports:
+      - "8001:8001"
+    depends_on:
+      - mongodb
+    environment:
+      MONGO_URL: "mongodb://mongodb:27017/real_estate_db"
+      DB_NAME: "real_estate_db"
+      CORS_ORIGINS: "*"
+      CLOUDINARY_API_KEY: ""
+      CLOUDINARY_API_SECRET: ""
+      CLOUDINARY_CLOUD: ""
+    volumes:
+      - ./backend:/app
+      - /app/node_modules
+    networks:
+      - amit-wolf-network
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8001/api/"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+  # Frontend web application
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: amit-wolf-frontend
+    restart: unless-stopped
+    ports:
+      - "3000:80"
+    depends_on:
+      - backend
+    environment:
+      REACT_APP_BACKEND_URL: "http://localhost:8001"
+    networks:
+      - amit-wolf-network
+
+  # Development frontend (alternative to built version)
+  frontend-dev:
+    image: node:18-alpine
+    container_name: amit-wolf-frontend-dev
+    working_dir: /app
+    restart: unless-stopped
+    ports:
+      - "3001:3000"
+    depends_on:
+      - backend
+    environment:
+      REACT_APP_BACKEND_URL: "http://localhost:8001"
+      WDS_SOCKET_PORT: "3001"
+    volumes:
+      - ./frontend:/app
+      - /app/node_modules
+    command: sh -c "yarn install && yarn start"
+    networks:
+      - amit-wolf-network
+    profiles:
+      - dev
+
+volumes:
+  mongodb_data:
+    driver: local
+
+networks:
+  amit-wolf-network:
+    driver: bridge
