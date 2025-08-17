@@ -28,7 +28,7 @@ import {
 } from 'lucide-react';
 
 const RealEstateHome = () => {
-  const [language, setLanguage] = useState('he');
+  const [language, setLanguage] = useState('he'); // Always Hebrew
   const [filters, setFilters] = useState({});
   const [properties, setProperties] = useState([]);
   const [loading, setLoading] = useState(true);
@@ -40,8 +40,8 @@ const RealEstateHome = () => {
   });
   const [showAllProperties, setShowAllProperties] = useState(false);
 
-  const t = (key) => translations[language][key] || key;
-  const isRTL = language === 'he';
+  const t = (key) => translations.he[key] || key; // Always use Hebrew
+  const isRTL = true; // Always RTL for Hebrew
 
   // Fetch properties from API
   useEffect(() => {
