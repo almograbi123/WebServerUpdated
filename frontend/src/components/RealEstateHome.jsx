@@ -123,12 +123,12 @@ const RealEstateHome = () => {
       const response = await axios.post(`${BACKEND_URL}/api/contact`, contactForm);
       
       if (response.status === 200) {
-        alert(isRTL ? 'תודה על פנייתך! עמית יחזור אליך בקרוב.' : 'Thank you for your message! Amit will contact you soon.');
+        alert('תודה על פנייתך! עמית יחזור אליך בקרוב.');
         setContactForm({ name: '', email: '', phone: '', message: '' });
       }
     } catch (error) {
       console.error('Error submitting contact form:', error);
-      alert(isRTL ? 'שגיאה בשליחת ההודעה. אנא נסו שנית.' : 'Error sending message. Please try again.');
+      alert('שגיאה בשליחת ההודעה. אנא נסו שנית.');
     }
   };
 
