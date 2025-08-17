@@ -32,7 +32,6 @@ export default function BrandHeader({ language = 'he' }) {
 
           {/* Desktop Navigation */}
           <nav className="hidden md:flex items-center space-x-8 space-x-reverse">
-            <LanguageToggle currentLanguage={language} onLanguageChange={onLanguageChange} />
             <a href="#properties" className="text-gray-700 hover:text-emerald-600 font-medium transition-colors duration-200">
               נכסים
             </a>
