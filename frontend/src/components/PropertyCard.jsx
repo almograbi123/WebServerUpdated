@@ -40,9 +40,9 @@ const PropertyCard = ({ property, language, onViewDetails, onContact }) => {
     <Card className="group overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 border-0 bg-white">
       {/* Property Image */}
       <div className="relative h-64 overflow-hidden">
-        {property.images && property.images.length > 0 ? (
+        {(property.images && property.images.length > 0) || property.image ? (
           <img
-            src={property.images[0]}
+            src={property.images?.[0] || property.image}
             alt={property.title[language]}
             className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
           />
