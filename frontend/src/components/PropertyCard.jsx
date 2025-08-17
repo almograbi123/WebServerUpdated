@@ -138,7 +138,7 @@ const PropertyCard = ({ property, onViewDetails, onContact }) => {
               className="border-emerald-600 text-emerald-600 hover:bg-emerald-50 transition-all duration-200"
             >
               <Phone className="h-4 w-4 mr-1" />
-              {isRTL ? 'התקשר' : 'Call'}
+              התקשר
             </Button>
             
             {waHref && (
