@@ -135,7 +135,7 @@ const RealEstateHome = () => {
   return (
     <div className={`min-h-screen bg-gray-50 ${isRTL ? 'rtl' : 'ltr'}`} dir={isRTL ? 'rtl' : 'ltr'}>
       {/* Header */}
-      <BrandHeader language={language} onLanguageChange={setLanguage} />
+      <BrandHeader language="he" onLanguageChange={() => {}} />
 
       {/* Hero Section */}
       <AgentHero />
