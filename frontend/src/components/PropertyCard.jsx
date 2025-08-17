@@ -45,7 +45,7 @@ const PropertyCard = ({ property, onViewDetails, onContact }) => {
         {(property.images && property.images.length > 0) || property.image ? (
           <img
             src={property.images?.[0] || property.image}
-            alt={property.title[language]}
+            alt={property.title.he}
             className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
           />
         ) : (
