@@ -149,7 +149,7 @@ const RealEstateHome = () => {
           </div>
           
           <SearchFilters
-            language={language}
+            language="he"
             filters={filters}
             onFiltersChange={setFilters}
             onSearch={handleSearch}
