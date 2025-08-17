@@ -380,8 +380,8 @@ const RealEstateHome = () => {
                     <MapPin className="h-5 w-5 text-emerald-400" />
                   </div>
                   <div>
-                    <p className="font-medium text-white">{isRTL ? 'קריית אונו והאזור' : 'Kiryat Ono & Area'}</p>
-                    <p className="text-sm text-gray-400">{isRTL ? 'אזור השירות' : 'Service Area'}</p>
+                    <p className="font-medium text-white">קריית אונו והאזור</p>
+                    <p className="text-sm text-gray-400">אזור השירות</p>
                   </div>
                 </div>
               </div>
