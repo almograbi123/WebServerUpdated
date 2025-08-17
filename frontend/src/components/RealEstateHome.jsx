@@ -400,12 +400,12 @@ const RealEstateHome = () => {
               </ul>
               
               <div className="pt-4 mt-6 border-t border-gray-700">
-                <p className="text-emerald-400 font-semibold mb-2">{isRTL ? 'שעות פעילות:' : 'Working Hours:'}</p>
+                <p className="text-emerald-400 font-semibold mb-2">שעות פעילות:</p>
                 <p className="text-gray-300 text-sm">
-                  {isRTL ? 'ראשון - חמישי: 9:00 - 21:00' : 'Sun - Thu: 9:00 - 21:00'}
+                  ראשון - חמישי: 9:00 - 21:00
                 </p>
                 <p className="text-gray-300 text-sm">
-                  {isRTL ? 'שישי: 9:00 - 14:00' : 'Fri: 9:00 - 14:00'}
+                  שישי: 9:00 - 14:00
                 </p>
               </div>
             </div>
