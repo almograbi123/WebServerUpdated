@@ -83,11 +83,11 @@ const PropertyCard = ({ property, onViewDetails, onContact }) => {
         {/* Property Title & Location */}
         <div className="space-y-2">
           <h3 className="text-xl font-bold text-gray-900 line-clamp-2 group-hover:text-emerald-600 transition-colors">
-            {property.title[language]}
+            {property.title.he}
           </h3>
-          <div className={`flex items-center space-x-2 text-gray-600 ${isRTL ? 'space-x-reverse' : ''}`}>
+          <div className={`flex items-center space-x-2 text-gray-600 space-x-reverse`}>
             <MapPin className="h-4 w-4 text-emerald-600" />
-            <span className="text-sm">{property.location[language]}</span>
+            <span className="text-sm">{property.location.he}</span>
           </div>
         </div>
 
