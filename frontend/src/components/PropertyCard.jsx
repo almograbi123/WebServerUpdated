@@ -92,23 +92,23 @@ const PropertyCard = ({ property, onViewDetails, onContact }) => {
         </div>
 
         {/* Property Features */}
-        <div className={`flex items-center space-x-6 ${isRTL ? 'space-x-reverse' : ''} py-3 border-t border-gray-100`}>
-          <div className={`flex items-center space-x-2 ${isRTL ? 'space-x-reverse' : ''}`}>
+        <div className={`flex items-center space-x-6 space-x-reverse py-3 border-t border-gray-100`}>
+          <div className={`flex items-center space-x-2 space-x-reverse`}>
             <Bed className="h-4 w-4 text-emerald-600" />
             <span className="text-sm font-medium text-gray-700">
-              {property.bedrooms} {isRTL ? 'חדרים' : 'Beds'}
+              {property.bedrooms} חדרים
             </span>
           </div>
-          <div className={`flex items-center space-x-2 ${isRTL ? 'space-x-reverse' : ''}`}>
+          <div className={`flex items-center space-x-2 space-x-reverse`}>
             <Bath className="h-4 w-4 text-emerald-600" />
             <span className="text-sm font-medium text-gray-700">
-              {property.bathrooms} {isRTL ? 'אמבטיות' : 'Baths'}
+              {property.bathrooms} אמבטיות
             </span>
           </div>
-          <div className={`flex items-center space-x-2 ${isRTL ? 'space-x-reverse' : ''}`}>
+          <div className={`flex items-center space-x-2 space-x-reverse`}>
             <Square className="h-4 w-4 text-emerald-600" />
             <span className="text-sm font-medium text-gray-700">
-              {property.size} {isRTL ? 'מ"ר' : 'sqm'}
+              {property.size || property.sqft} מ"ר
             </span>
           </div>
         </div>
